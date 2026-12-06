@@ -4,7 +4,7 @@ from flask import request
 
 app = Flask(__name__)
 
-app.secret_key = "mou_secret_key"
+app.secret_key = "mou"
 
 EMAIL = "sandm@gmail.com"
 PASSWORD = "samirlovesmou"
