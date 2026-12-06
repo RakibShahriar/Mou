@@ -27,7 +27,7 @@ def login():
         else:
             return render_template(
                 "login.html",
-                error="Incorrect Gmail or password."
+                error="Incorrect"
             )
 
     return render_template("login.html")
@@ -116,7 +116,7 @@ def page12():
 
         return render_template(
             "page12.html",
-            error="Incorrect password. Try again ❤️"
+            error="Incorrect"
         )
 
     return render_template("page12.html")
