@@ -138,5 +138,17 @@ def page15():
 
     return render_template("page15.html")
 
+@app.route("/page16")
+def page16():
+    if not session.get("logged_in"):
+        return redirect(url_for("login"))
+    return render_template("page16.html")
+
+@app.route("/page17")
+def page17():
+    if not session.get("logged_in"):
+        return redirect(url_for("login"))
+    return render_template("page17.html")
+
 if __name__ == "__main__":
     app.run(debug=True)
