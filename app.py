@@ -6,7 +6,7 @@ app = Flask(__name__)
 
 app.secret_key = "mou"
 
-EMAIL = "sandm@gmail.com"
+# EMAIL = "sandm@gmail.com"
 PASSWORD = "samirlovesmou"
 
 PAGE12_PASSWORD = "yes"
@@ -17,10 +17,10 @@ def login():
 
     if request.method == "POST":
 
-        email = request.form["email"]
+        # email = request.form["email"]
         password = request.form["password"]
 
-        if email == EMAIL and password == PASSWORD:
+        if password == PASSWORD:
             session["logged_in"] = True
             return redirect(url_for("page1"))
 
